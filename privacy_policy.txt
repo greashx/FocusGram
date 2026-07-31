@@ -1,0 +1,53 @@
+PRIVACY POLICY — FocusGram
+
+Last Updated: July 31, 2026
+
+1. INTRODUCTION
+
+FocusGram is a Chrome browser extension that filters algorithmic content
+(Reels, Explore, Suggested posts) on Instagram Web to help users maintain
+focus and productivity. This Privacy Policy explains how FocusGram handles
+user data.
+
+2. DATA COLLECTION
+
+FocusGram does NOT collect, transmit, store, or share any personal data,
+browsing history, or user behavior. The extension operates entirely within
+the user's local browser environment.
+
+3. DATA USAGE
+
+The extension stores only user-defined toggle preferences (e.g., whether
+to block Reels, Explore, or Suggested content) using Chrome's built-in
+`chrome.storage.sync` API. This data is:
+
+  - Stored locally in the user's browser profile.
+  - Synced across Chrome profiles via the user's Google account (if
+    Chrome Sync is enabled), using Google's own infrastructure.
+  - Never transmitted to any third-party server or external service
+    operated by the developer.
+
+4. PERMISSIONS JUSTIFICATION
+
+  - "storage": Required to persist the user's toggle preferences across
+    browser sessions.
+  - Content Script on "instagram.com": Required to modify the Instagram
+    Web DOM to hide algorithmic content elements. The content script only
+    reads and modifies visual display properties; it does not extract,
+    copy, or transmit any page content or user data.
+
+5. THIRD-PARTY SERVICES
+
+FocusGram does not integrate with, communicate with, or send data to any
+third-party analytics, advertising, or tracking services.
+
+6. CHANGES TO THIS POLICY
+
+Any updates to this Privacy Policy will be reflected in this document with
+an updated "Last Updated" date. Users are encouraged to review this policy
+periodically.
+
+7. CONTACT
+
+For questions or concerns about this Privacy Policy, please open an issue
+on the FocusGram GitHub repository.

@@ -1,0 +1,166 @@
+/* ============================================
+   FocusGram — styles.css
+   Dynamic class-scoped early hiding.
+   Loaded at document_start for flicker-free hiding.
+   ============================================ */
+
+/* 1. REELS NAVIGATION & CONTENT */
+html.focusgram-block-reels a[href="/reels/"],
+html.focusgram-block-reels a[href="/reels"],
+html.focusgram-block-reels a[href$="/reels/"],
+html.focusgram-block-reels a[href$="/reels"],
+html.focusgram-block-reels a[href*="/explore/reels/"],
+html.focusgram-block-reels svg[aria-label="Reels"],
+html.focusgram-block-reels [data-visualcompletion="media-vc-image"][aria-label*="Reels"] {
+  display: none !important;
+}
+
+/* 2. EXPLORE PAGE ENTRY POINTS */
+html.focusgram-block-explore a[href="/explore/"],
+html.focusgram-block-explore a[href="/explore"],
+html.focusgram-block-explore a[href$="/explore/"],
+html.focusgram-block-explore a[href$="/explore"] {
+  display: none !important;
+}
+
+/* 3. SUGGESTED ACCOUNTS & ALGORITHMIC RECOMMENDATIONS */
+html.focusgram-block-suggested [aria-label*="Suggested for you"],
+html.focusgram-block-suggested [aria-label*="Suggested accounts"],
+html.focusgram-block-suggested [aria-label*="Who to follow"],
+html.focusgram-block-suggested [data-testid*="suggested"],
+html.focusgram-block-suggested [data-testid*="recommended"],
+html.focusgram-block-suggested [aria-label*="See All"],
+html.focusgram-block-suggested [aria-label*="See more"],
+html.focusgram-block-suggested [aria-label*="Trending"],
+html.focusgram-block-suggested [aria-label*="Suggested"],
+html.focusgram-block-suggested aside [aria-label*="Suggested"],
+html.focusgram-block-suggested aside [aria-label*="Trending"] {
+  display: none !important;
+}
+
+/* 4. SHOP & MARKETING DECORATIONS */
+html.focusgram-active a[href*="/shop/"] {
+  display: none !important;
+}
+
+/* 5. ALGORITHMIC POPUPS & DIALOGS */
+html.focusgram-active [role="dialog"] [aria-label*="Turn on"],
+html.focusgram-active [role="dialog"] [aria-label*="Notifications"],
+html.focusgram-active dialog [aria-label*="Notifications"],
+html.focusgram-active [role="dialog"] [aria-label*="Add"] {
+  display: none !important;
+}
+
+/* 6. TIMER EXPIRED OVERLAY */
+#focusgram-timer-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  background: linear-gradient(135deg, #0b0b0e, #12121a) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  overflow: hidden !important;
+}
+
+.timer-expired-content {
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.timer-expired-content h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 12px;
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.timer-expired-sub {
+  font-size: 16px;
+  color: #9ca3af;
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+html.focusgram-timer-active {
+  overflow: hidden !important;
+}
+
+/* MONOCHROME OVERLAY */
+html.focusgram-monochrome {
+  filter: grayscale(100%) !important;
+  transition: filter 0.3s ease !important;
+}
+
+/* FLOATING TIMER WIDGET */
+#focusgram-timer-widget {
+  position: fixed !important;
+  width: 160px;
+  background: linear-gradient(135deg, #1a1a2e, #16213e) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), 0 0 12px rgba(99, 102, 241, 0.15);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  color: #f3f4f6;
+  user-select: none;
+  cursor: default;
+}
+
+.timer-widget-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  cursor: grab;
+}
+
+.timer-widget-header:active {
+  cursor: grabbing;
+}
+
+.timer-widget-title {
+  font-size: 10px;
+  font-weight: 600;
+  color: #a5b4fc;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.timer-widget-close {
+  font-size: 14px;
+  color: #6b7280;
+  cursor: pointer;
+  line-height: 1;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+}
+
+.timer-widget-close:hover {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.timer-widget-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.timer-widget-time {
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #f3f4f6;
+  letter-spacing: 0.05em;
+}

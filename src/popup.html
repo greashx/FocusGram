@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusGram</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="header">
+    <div class="brand">
+      <div class="logo-container">
+        <img class="logo-img" src="../icons/icon48.png" alt="FocusGram Logo"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-fallback" style="display:none">FG</span>
+      </div>
+      <div class="title">FocusGram</div>
+    </div>
+  </div>
+
+  <!-- Master Control Card -->
+  <div class="master-card">
+    <div class="master-info">
+      <div class="master-title">Extension Status</div>
+      <div class="master-status">
+        <span class="pulse-dot" id="statusDot"></span>
+        <span id="statusText">Checking...</span>
+      </div>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="focusgramToggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Timer Card -->
+  <div class="timer-card">
+    <div class="timer-header">
+      <div class="timer-title">Session Timer</div>
+      <div class="timer-display" id="timerDisplay">--:--</div>
+    </div>
+    <div class="timer-controls">
+      <input type="number" id="timerInput" value="5" min="1" max="480" class="timer-input">
+      <span class="timer-unit">min</span>
+    </div>
+    <div class="timer-actions">
+      <button class="timer-btn timer-btn-start" id="timerStartBtn">Start</button>
+      <button class="timer-btn timer-btn-pause" id="timerPauseBtn">Pause</button>
+      <button class="timer-btn timer-btn-reset" id="timerResetBtn">Reset</button>
+    </div>
+  </div>
+
+  <!-- Granular Filtering Options Card -->
+  <div class="features-card">
+    <div class="feature-item" id="itemReels">
+      <div class="feature-details">
+        <span class="feature-label">Hide Reels & Videos</span>
+        <span class="feature-desc">Blocks Reels tabs, video posts, and redirects reels</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggleReels" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-item" id="itemExplore">
+      <div class="feature-details">
+        <span class="feature-label">Hide Explore Grid</span>
+        <span class="feature-desc">Blocks Explore links and redirects explore</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggleExplore" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-item" id="itemSuggested">
+      <div class="feature-details">
+        <span class="feature-label">Hide Suggested Content</span>
+        <span class="feature-desc">Removes "Suggested for you" rows, sidebars, and recommendation boxes</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggleSuggested" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="feature-item" id="itemMonochrome">
+      <div class="feature-details">
+        <span class="feature-label">Monochrome Mode</span>
+        <span class="feature-desc">Applies a grayscale filter to the entire page for a distraction-free experience</span>
+      </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleMonochrome">
+          <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="feature-item" id="itemFollowing">
+      <div class="feature-details">
+        <span class="feature-label">Force Following Feed</span>
+        <span class="feature-desc">Automatically redirects home page to the chronological Following tab</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggleFollowing" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="footer">
+    FocusGram v1.1.0 — Take Back Your Feed
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "focusgram",
+  "version": "1.1.0",
+  "description": "Remove algorithmic content from Instagram Web. See only posts from accounts you follow.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/focusgram/extension.git"
+  },
+  "keywords": [
+    "chrome-extension",
+    "instagram",
+    "focus",
+    "productivity",
+    "ad-block",
+    "privacy"
+  ],
+  "license": "MIT",
+  "author": "FocusGram Contributors",
+  "homepage": "https://github.com/focusgram/extension#readme",
+  "scripts": {
+    "zip": "node scripts/zip.js",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}
