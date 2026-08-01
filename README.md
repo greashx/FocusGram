@@ -26,7 +26,7 @@ FocusGram is a modern, privacy-focused Web Extension designed to declutter Insta
 
 ---
 
-## 3Privacy Policy (Mandatory)
+## Privacy Policy (Mandatory)
 - **Data Usage Declaration**: **"No Data Collection"**. The extension runs entirely locally in the user's browser, stores settings inside local browser storage (`chrome.storage.sync`), and does not transmit any user data or browsing behavior to external servers.
 
 ---
